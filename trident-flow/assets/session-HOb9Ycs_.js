@@ -1,1 +1,0 @@
-var e=[],t=new Set,n=new Map,r=e=>n.get(e),i=(e,t)=>void n.set(e,t),a={entry:null,filter:`all`},o=()=>a,s=e=>void(a={...a,...e});function c(t){e.push(t),e.length>50&&e.shift()}function l(){return e[e.length-1]}function u(){return e.pop()}export{u as a,i as c,r as i,t as n,c as o,l as r,s,o as t};
